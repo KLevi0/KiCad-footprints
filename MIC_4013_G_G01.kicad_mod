@@ -1,0 +1,185 @@
+(footprint "MIC_4013_G_G01"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Omnidirectional, -42dB, reflowable, electret condenser microphone https://www.cuidevices.com/product/resource/cmc-4013-smt-tr.pdf")
+	(tags "Microphone CUI ")
+	(property "Reference" "MK1"
+		(at 0 -3 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "b5fb324f-2d9d-4d21-a838-ec58d51dd0c5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Microphone"
+		(at 0 3 0)
+		(layer "F.Fab")
+		(uuid "9a34c2cd-a1c3-412f-8f0c-27a4fc2ccc45")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2410281656_SAMZO-MIC-4013-Y-T11_C42371095.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d4c3c6cd-10f7-45a7-bdb3-0c4b37851c26")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Microphone"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "19825ebf-340f-4618-9c8e-0a2b1bf51caf")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_circle
+		(center 0 0)
+		(end 2.1 0)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "818190d5-d5e5-4ac3-8ee4-61cf9d8e1e08")
+	)
+	(fp_arc
+		(start -0.93 0.61)
+		(mid -1.109602 0.076055)
+		(end -1.004533 -0.477402)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(layer "F.Paste")
+		(uuid "cad6bebf-59e3-4e10-b075-df264fbf24e7")
+	)
+	(fp_arc
+		(start -0.613945 -0.930398)
+		(mid -0.08 -1.11)
+		(end 0.473457 -1.004931)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(layer "F.Paste")
+		(uuid "49413b9c-5711-408e-8104-240293467102")
+	)
+	(fp_arc
+		(start 0.609999 0.929995)
+		(mid 0.076054 1.109597)
+		(end -0.477403 1.004528)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(layer "F.Paste")
+		(uuid "2ea287ea-7137-4b15-8a3d-3e7fa05673f6")
+	)
+	(fp_arc
+		(start 0.935467 -0.607402)
+		(mid 1.115069 -0.073457)
+		(end 1.01 0.48)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(layer "F.Paste")
+		(uuid "0c0d4a93-09dc-4037-aeb4-ed32002f907e")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 2.25 0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "1b43a4da-8f38-4718-804e-f19a4c4cfc16")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 2 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "5f269915-c0ce-4d5b-a01a-069b10dfef93")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "266c4630-c793-4f4d-a7a3-aba50a9f1a9a")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(pad "1" smd circle
+		(at 0 0)
+		(size 0.8 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(clearance 0.3)
+		(uuid "00c685ab-942e-40fc-af5f-d60edb8dd2ab")
+	)
+	(pad "2" smd custom
+		(at 0.9 -0.675)
+		(size 0.2 0.2)
+		(layers "F.Cu" "F.Mask")
+		(thermal_bridge_angle 90)
+		(thermal_gap 0.3)
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_circle
+				(center -0.9 0.675)
+				(end 0.215 0.675)
+				(width 0.5)
+				(fill no)
+			)
+		)
+		(uuid "8166b307-b2a9-49cd-8628-ebdfe8b8e566")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/Sensor_Audio.3dshapes/CUI_CMC-4013-SMT.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1,0 +1,166 @@
+(footprint "Inductor_CD43"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0.915 2.04 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "0a8c08f6-3f82-4e0d-98d9-259211ab1314")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Inductor_CD43"
+		(at 0.915 3.54 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "6805072c-5b3a-4409-b5db-86eaff5dbb40")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0.915 2.54 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e73ef23b-49bc-48dc-8a8d-57b1d2a2adf7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0.915 2.54 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "97d5ad87-f290-478f-adb8-f745cca24f29")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_rect
+		(start -2.75 -2.5)
+		(end 2.75 2.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "450291a8-8ee0-4177-90ab-c625442b68f9")
+	)
+	(fp_line
+		(start -1.625 0)
+		(end 1.625 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "dc5d467a-1025-404b-8cac-7ab809856feb")
+	)
+	(fp_rect
+		(start -2.75 -2.5)
+		(end 2.75 2.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "2f356ec1-9540-4360-9407-22a9d0765546")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0.915 5.04 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "4b342574-3855-4b48-b5ff-805fc7f39315")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd custom
+		(at -1.625 0)
+		(size 1.75 1.75)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 90)
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -0.875 -1.55) (xy -0.863534 -1.676179) (xy -0.81333 -1.837289) (xy -0.726028 -1.981703) (xy -0.606703 -2.101028)
+					(xy -0.462289 -2.18833) (xy -0.301179 -2.238534) (xy -0.175 -2.25) (xy 0.175 -2.25) (xy 0.301179 -2.238534)
+					(xy 0.462289 -2.18833) (xy 0.606703 -2.101028) (xy 0.726028 -1.981703) (xy 0.81333 -1.837289) (xy 0.863534 -1.676179)
+					(xy 0.875 -1.55) (xy 0.875 1.55) (xy 0.863534 1.676179) (xy 0.81333 1.837289) (xy 0.726028 1.981703)
+					(xy 0.606703 2.101028) (xy 0.462289 2.18833) (xy 0.301179 2.238534) (xy 0.175 2.25) (xy -0.175 2.25)
+					(xy -0.301179 2.238534) (xy -0.462289 2.18833) (xy -0.606703 2.101028) (xy -0.726028 1.981703)
+					(xy -0.81333 1.837289) (xy -0.863534 1.676179) (xy -0.875 1.55)
+				)
+				(width 0)
+				(fill yes)
+			)
+			(gr_rect
+				(start 0 -2.25)
+				(end 0.875 2.25)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "b8930ecc-c3a3-45f5-9c46-5d65c18bee66")
+	)
+	(pad "2" smd custom
+		(at 1.625 0 180)
+		(size 1.75 1.75)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 90)
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -0.875 -1.55) (xy -0.863534 -1.676179) (xy -0.81333 -1.837289) (xy -0.726028 -1.981703) (xy -0.606703 -2.101028)
+					(xy -0.462289 -2.18833) (xy -0.301179 -2.238534) (xy -0.175 -2.25) (xy 0.175 -2.25) (xy 0.301179 -2.238534)
+					(xy 0.462289 -2.18833) (xy 0.606703 -2.101028) (xy 0.726028 -1.981703) (xy 0.81333 -1.837289) (xy 0.863534 -1.676179)
+					(xy 0.875 -1.55) (xy 0.875 1.55) (xy 0.863534 1.676179) (xy 0.81333 1.837289) (xy 0.726028 1.981703)
+					(xy 0.606703 2.101028) (xy 0.462289 2.18833) (xy 0.301179 2.238534) (xy 0.175 2.25) (xy -0.175 2.25)
+					(xy -0.301179 2.238534) (xy -0.462289 2.18833) (xy -0.606703 2.101028) (xy -0.726028 1.981703)
+					(xy -0.81333 1.837289) (xy -0.863534 1.676179) (xy -0.875 1.55)
+				)
+				(width 0)
+				(fill yes)
+			)
+			(gr_rect
+				(start 0 -2.25)
+				(end 0.875 2.25)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "9a888c53-07e1-4022-b51b-a8e089fca1e7")
+	)
+	(embedded_fonts no)
+)

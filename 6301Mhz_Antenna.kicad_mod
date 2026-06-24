@@ -1,0 +1,139 @@
+(footprint "6301Mhz_Antenna"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0.05 1.4 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "16482a3d-bc49-4839-828f-76a29fee9707")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "6301Mhz_Antenna"
+		(at 0 0.365 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "521bf502-bd8c-445d-bb28-5baed12561eb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 -0.635 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6de70e88-a063-47a0-891c-f69c0eacdb72")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 -0.635 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "25c428a3-5e84-412b-8019-0c8d3c68009f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_rect
+		(start -8 -12.635)
+		(end 8 -0.635)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "Margin")
+		(uuid "2870458e-47af-4614-81e9-f9fffbe078f3")
+	)
+	(fp_rect
+		(start -10 -15.635)
+		(end 10 1.865)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "3530f42e-79dd-413a-b9ab-fc27c7fee93b")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 1.865 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "653ef7a8-721b-4073-9d84-ec291f842718")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd custom
+		(at 0 0)
+		(size 0.32 1.27)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(options
+			(clearance outline)
+			(anchor rect)
+		)
+		(primitives
+			(gr_line
+				(start 0 -0.635)
+				(end 0 -4.8399)
+				(width 0.32)
+			)
+			(gr_rect
+				(start -3.465 -11.955)
+				(end 3.465 -4.844)
+				(width 0)
+				(fill yes)
+			)
+			(gr_rect
+				(start -7.24 -11.955)
+				(end -0.31 -0.635)
+				(width 0)
+				(fill yes)
+			)
+			(gr_rect
+				(start 0.31 -11.955)
+				(end 7.24 -0.635)
+				(width 0)
+				(fill yes)
+			)
+			(gr_poly
+				(pts
+					(xy -1.27 -8.844) (xy -1.255499 -8.916901) (xy -1.214204 -8.978704) (xy -1.152401 -9.019999) (xy -1.0795 -9.0345)
+					(xy 1.0795 -9.0345) (xy 1.152401 -9.019999) (xy 1.214204 -8.978704) (xy 1.255499 -8.916901) (xy 1.27 -8.844)
+					(xy 1.27 -7.955) (xy 1.255499 -7.882099) (xy 1.214204 -7.820296) (xy 1.152401 -7.779001) (xy 1.0795 -7.7645)
+					(xy -1.0795 -7.7645) (xy -1.152401 -7.779001) (xy -1.214204 -7.820296) (xy -1.255499 -7.882099)
+					(xy -1.27 -7.955)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "37d8c16f-0253-486c-a9d1-aee2b115399b")
+	)
+	(embedded_fonts no)
+)

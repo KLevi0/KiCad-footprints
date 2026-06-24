@@ -1,0 +1,234 @@
+(footprint "3P_JBC_POWER"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "J3"
+		(at 0.25 -2.25 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "a7227a5c-9552-495e-a27a-8e556aa9bd47")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Conn_01x03_Pin"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "45b17e42-a401-48ba-a413-6ba9616954fd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" "3P_JBC_POWER"
+		(at 0.25 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c631e623-187f-4c6c-916c-e4e104c1ab10")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e8d5d56b-4dd6-437f-8435-b0b0e468dbb9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Generic connector, single row, 01x03, script generated"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c5bf195b-f5b7-41c7-952d-afc0ea569180")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -3 -6.5)
+		(end -3 6.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "55a330c9-321e-4708-9512-d3b932724387")
+	)
+	(fp_line
+		(start -2.5 7)
+		(end 2.5 7)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "15808165-4810-4724-a5ca-e979f62c9ab1")
+	)
+	(fp_line
+		(start 2.5 -7)
+		(end -2.5 -7)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "b1543b52-263f-4119-b1ee-839610f0f3d8")
+	)
+	(fp_line
+		(start 3 6.5)
+		(end 3 -6.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "23dfca17-ae00-40bd-8e16-b24952a4b442")
+	)
+	(fp_arc
+		(start -3 -6.5)
+		(mid -2.853553 -6.853553)
+		(end -2.5 -7)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "40d1f7fb-05e9-45d4-87fe-073718d2ebcf")
+	)
+	(fp_arc
+		(start -2.5 7)
+		(mid -2.853553 6.853553)
+		(end -3 6.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "a165b449-430f-4352-b1ee-e6d91a6ffcb0")
+	)
+	(fp_arc
+		(start 2.5 -7)
+		(mid 2.853553 -6.853553)
+		(end 3 -6.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "58531c70-a031-43c5-bd70-4c238b7270a7")
+	)
+	(fp_arc
+		(start 3 6.5)
+		(mid 2.853553 6.853553)
+		(end 2.5 7)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "7d6dbbea-938c-4d01-916a-3581e420bde2")
+	)
+	(fp_text user "24V"
+		(at -6 5.75 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "1a4245f0-1a37-4b82-bd67-0667b0e6a060")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "GND"
+		(at -6.25 1 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "5357e8ef-5672-48a3-8906-c8cc80772609")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "5V"
+		(at -5 -4.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "7340a61f-8086-4d56-83f8-d5beb2e399d5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "dcebe6e1-3c9d-43e3-8c29-771ecfddea51")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at 0 -5)
+		(size 5 3)
+		(drill 2)
+		(layers "*.Cu" "*.Paste" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.125)
+		(uuid "a5553a8d-cee0-490f-87c4-126391e32065")
+	)
+	(pad "2" thru_hole roundrect
+		(at 0 0)
+		(size 5 3)
+		(drill 2)
+		(layers "*.Cu" "*.Paste" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.125)
+		(thermal_bridge_width 6)
+		(uuid "9e558e76-87fd-43d3-b11b-2f09f3dbebc1")
+	)
+	(pad "3" thru_hole roundrect
+		(at 0 5)
+		(size 5 3)
+		(drill 2)
+		(layers "*.Cu" "*.Paste" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.125)
+		(thermal_bridge_width 6)
+		(uuid "c866bf9f-d6c7-4fe6-b037-ff8190d32d34")
+	)
+)

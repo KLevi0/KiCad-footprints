@@ -1,0 +1,301 @@
+(footprint "S1M_SS34"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "D1"
+		(at 0.5 -4 180)
+		(layer "F.SilkS")
+		(uuid "bffa142e-b581-4350-8508-cb3227a1a9a0")
+		(effects
+			(font
+				(size 1.4 1.4)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "1N5822"
+		(at 10.5 -1 180)
+		(layer "F.Fab")
+		(uuid "6500b9c1-8733-43db-8dff-db83e1a2b529")
+		(effects
+			(font
+				(size 1.4 1.4)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" "S1M_SS34"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "45af9dfa-67eb-4f7b-8029-8794b1860d0b")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" "http://www.vishay.com/docs/88526/1n5820.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4c5fc799-77c0-4744-8674-363679daf84f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "40V 3A Schottky Barrier Rectifier Diode, DO-201AD"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5b1107bc-132c-4f6c-aea9-ec8b904b55bc")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -2.8 -1.475)
+		(end 2.8 -1.475)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fcd2174b-bbe1-4e40-86d7-c3c8397a13ec")
+	)
+	(fp_line
+		(start -2.8 -1.1)
+		(end -2.8 -1.475)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "30fe4612-72c9-481e-a2f7-f804269d3c08")
+	)
+	(fp_line
+		(start -2.8 1.475)
+		(end -2.8 1.1)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b858376a-c6a9-4a7c-afef-d74b355a4c06")
+	)
+	(fp_line
+		(start -0.75 0)
+		(end -0.25 0)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "b6139447-fdf6-4847-ab9e-2fe2a1aa6e57")
+	)
+	(fp_line
+		(start -0.25 -0.75)
+		(end -0.25 0.75)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "5e9e46b3-cc4a-4238-8a8c-d420b40d6cd7")
+	)
+	(fp_line
+		(start -0.25 0)
+		(end 0.5 -0.75)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "7a36a1ce-d967-4ab7-a8c6-2e6575a2704a")
+	)
+	(fp_line
+		(start 0.5 -0.75)
+		(end 0.5 0.75)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "e651ce5f-39db-48fb-9cf3-3ce78ecaf99e")
+	)
+	(fp_line
+		(start 0.5 0)
+		(end 0.75 0)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "f6aad707-6753-48ef-b24b-441664b2ed90")
+	)
+	(fp_line
+		(start 0.5 0.75)
+		(end -0.25 0)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "6902225a-98d9-43d7-b8f0-bab3827be3fd")
+	)
+	(fp_line
+		(start 2.8 -1.475)
+		(end 2.8 -1.1)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "df610384-199f-4539-b24b-ab963433d25c")
+	)
+	(fp_line
+		(start 2.8 1.1)
+		(end 2.8 1.475)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "dedbe5b8-7fe4-4c08-82f9-2e215be542f1")
+	)
+	(fp_line
+		(start 2.8 1.475)
+		(end -2.8 1.475)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "71f63581-212a-4fae-bb4f-dacaad580409")
+	)
+	(fp_circle
+		(center -3.755 0)
+		(end -3.655 0)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "ebaf440d-d2f3-4e04-b396-8dac989d2cdf")
+	)
+	(fp_line
+		(start -3.555 -1.725)
+		(end 3.555 -1.725)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "502ca67d-04da-4d15-96f8-ae13d4b2eeac")
+	)
+	(fp_line
+		(start -3.555 1.725)
+		(end -3.555 -1.725)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "fa9a9196-6468-4dac-8685-9e31b668187d")
+	)
+	(fp_line
+		(start 3.555 -1.725)
+		(end 3.555 1.725)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "10633882-578a-4816-a0d5-8ccec2280b43")
+	)
+	(fp_line
+		(start 3.555 1.725)
+		(end -3.555 1.725)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a6c6a359-5eef-45a6-b672-e50903bcebab")
+	)
+	(fp_line
+		(start -2.8 -1.475)
+		(end 2.8 -1.475)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "608860cc-69fe-46e7-874f-51740bc4bae9")
+	)
+	(fp_line
+		(start -2.8 1.475)
+		(end -2.8 -1.475)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5d7d869d-a151-4c49-bc5b-dda0f9789610")
+	)
+	(fp_line
+		(start 2.8 -1.475)
+		(end 2.8 1.475)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "54b17b6e-3f0d-4e3a-8d5c-263e1a4ec131")
+	)
+	(fp_line
+		(start 2.8 1.475)
+		(end -2.8 1.475)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2012a118-a468-4c20-b326-da3f135263dc")
+	)
+	(fp_circle
+		(center -3.755 0)
+		(end -3.655 0)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.Fab")
+		(uuid "4fe7936f-0637-43e5-8d8b-2d7cf9f88ade")
+	)
+	(pad "1" smd rect
+		(at -2.14 0)
+		(size 2.33 1.56)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(solder_mask_margin 0.102)
+		(uuid "ec07a50d-0898-456d-bd23-dae6ea9a77cf")
+	)
+	(pad "2" smd rect
+		(at 2.14 0)
+		(size 2.33 1.56)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(solder_mask_margin 0.102)
+		(uuid "be1eb19d-b6fc-4a60-8b8c-abb92ade08bd")
+	)
+)
